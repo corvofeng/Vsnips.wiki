@@ -66,7 +66,7 @@ def get_quoting_style(snip):
 
 * 重写后的Javascript代码
 
-```javascrip
+```javascript
 function get_quoting_style() {
   let style = VIM_VARS_MAP.get("ultisnips_python_quoting_style") || "double";
   if (style === "single") {
