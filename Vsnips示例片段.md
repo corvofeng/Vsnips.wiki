@@ -109,22 +109,23 @@ endsnippet
 `get_markdown_title`是需要根据当前位置的上下文片段来确定的, 所以我们在处理代码片段中的这部分时, 返回了一个js函数,
 详细信息请查看[script_tpl.ts][2].
 
-```
+```javascript
 function get_markdown_title() {
   return jsFuncDecorator("js_markdown_title");  // `!js js_markdown_title`
 }
 ```
 而`js_markdown_title`也对应了一个函数:
 
-```
+```javascript
 function js_markdown_title(vsContext: VSnipContext) {
   let fn = vsContext.document.fileName;
   return path.basename(fn, path.extname(fn));
 }
-
 ```
+
+VsnipContext是对VSCode api的一层封装, 的具体定义请查看[vsnip_context][3].
 
 [1]: https://github.com/corvofeng/Vsnips/blob/master/src/generate.ts
 [2]: https://github.com/corvofeng/Vsnips/blob/master/src/script_tpl.ts
-
+[3]: https://github.com/corvofeng/Vsnips/blob/master/src/vsnip_context.ts
 
