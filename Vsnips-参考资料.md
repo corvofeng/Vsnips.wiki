@@ -39,3 +39,7 @@ https://stackoverflow.com/a/43578552
 https://github.com/budparr/language-hugo-vscode/blob/master/src/syntaxes/hugo.tmLanguage.json
 https://macromates.com/manual/en/language_grammars
 https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide
+
+### google风格的注释
+
+https://www.sphinx-doc.org/en/1.5/ext/example_google.html
